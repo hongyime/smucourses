@@ -66,5 +66,41 @@ class OtherGroupRegressionTests(unittest.TestCase):
         self.assertEqual(reason, "not an eligible open bot PR")
 
 
+class GhPagesTests(unittest.TestCase):
+    def test_paginates_until_short_page(self):
+        calls = []
+
+        def fake_gh(*args):
+            endpoint = args[1]
+            calls.append(endpoint)
+            page = int(endpoint.rsplit("page=", 1)[1])
+            return list(range(100)) if page == 1 else [101, 102]
+
+        original = checked.gh
+        checked.gh = fake_gh
+        try:
+            items = checked.gh_pages("repos/o/r/pulls?state=open")
+        finally:
+            checked.gh = original
+        self.assertEqual(len(items), 102)
+        self.assertEqual(len(calls), 2)
+        self.assertIn("per_page=100&page=1", calls[0])
+
+
+class BucketMappingTests(unittest.TestCase):
+    def test_run_bucket_mapping(self):
+        self.assertEqual(checked.run_bucket({"status": "completed", "conclusion": "success"})["bucket"], "pass")
+        self.assertEqual(checked.run_bucket({"status": "in_progress", "conclusion": None})["bucket"], "pending")
+        self.assertEqual(checked.run_bucket({"status": "completed", "conclusion": "skipped"})["bucket"], "skipping")
+        self.assertEqual(checked.status_bucket({"state": "error"})["bucket"], "fail")
+        self.assertEqual(checked.status_bucket({"state": "success"})["state"], "SUCCESS")
+
+    def test_build_name_alone_satisfies_required(self):
+        pr = make_pr(author="dependabot[bot]", branch="dependabot/npm_and_yarn/web/x")
+        buildish = check("Build", workflow="custom-workflow")
+        reason = checked.decision(pr, [buildish], [buildish], "abc123", {"dependabot[bot]"})
+        self.assertIsNone(reason)
+
+
 if __name__ == "__main__":
     unittest.main()

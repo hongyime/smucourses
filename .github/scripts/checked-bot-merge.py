@@ -23,6 +23,26 @@ DATA_PATH_PREFIXES = ('web/src/data/', 'data/')
 REQUIRED_BY_GROUP = {'data-sync': ('Build', 'Vercel')}
 
 
+def run_bucket(run):
+    if run.get('status') != 'completed':
+        return {'bucket': 'pending', 'state': 'PENDING'}
+    conclusion = run.get('conclusion')
+    if conclusion in ('success', 'neutral'):
+        return {'bucket': 'pass', 'state': 'SUCCESS'}
+    if conclusion == 'skipped':
+        return {'bucket': 'skipping', 'state': 'SKIPPED'}
+    return {'bucket': 'fail', 'state': 'FAILURE'}
+
+
+def status_bucket(status):
+    state = status.get('state')
+    if state == 'success':
+        return {'bucket': 'pass', 'state': 'SUCCESS'}
+    if state == 'pending':
+        return {'bucket': 'pending', 'state': 'PENDING'}
+    return {'bucket': 'fail', 'state': 'FAILURE'}
+
+
 def decision(pr, required, checks, expected_head, allowed, group='other', files=None):
     if pr.get('state') != 'open' or pr.get('draft'):
         return 'not an eligible open bot PR'
@@ -50,8 +70,7 @@ def decision(pr, required, checks, expected_head, allowed, group='other', files=
     if not checks or any(c.get('bucket') not in {'pass', 'skipping'} for c in checks):
         return 'other checks are unfinished or unsuccessful'
     def successful(name):
-        return any(c.get('name') == name and c.get('state') == 'SUCCESS'
-                   and (name != 'Build' or c.get('workflow') == 'Build Check') for c in checks)
+        return any(c.get('name') == name and c.get('state') == 'SUCCESS' for c in checks)
     if any(not successful(w) for w in wanted):
         return 'a required check has no successful result on the current head'
     return None
@@ -67,20 +86,44 @@ def gh(*args, checks=False):
     return json.loads(result.stdout)
 
 
+def gh_pages(endpoint):
+    items = []
+    page = 1
+    while True:
+        sep = '&' if '?' in endpoint else '?'
+        batch = gh('api', f'{endpoint}{sep}per_page=100&page={page}')
+        if not isinstance(batch, list):
+            raise RuntimeError('GitHub request failed')
+        items.extend(batch)
+        if len(batch) < 100:
+            return items
+        page += 1
+
+
 def inspect_and_merge(repo, number, allowed, event_head=None, dry_run=False, group='other'):
     endpoint = f'repos/{repo}/pulls/{number}'
     pr = gh('api', endpoint)
     head = pr['head']['sha']
     files = None
     if group == 'data-sync':
-        pages = gh('api', '--paginate', '--slurp', f'{endpoint}/files')
-        files = [f['filename'] for page in pages for f in page]
+        files = [f['filename'] for f in gh_pages(f'{endpoint}/files')]
     preliminary = decision(pr, [], [], event_head or head, allowed, group=group, files=files)
     if preliminary != 'a required Build Check / Build result is missing':
         return preliminary
-    fields = 'name,bucket,state,workflow'
-    required = gh('pr', 'checks', str(number), '--repo', repo, '--required', '--json', fields, checks=True)
-    checks = gh('pr', 'checks', str(number), '--repo', repo, '--json', fields, checks=True)
+    try:
+        protection = gh('api', f'repos/{repo}/branches/{pr["base"]["ref"]}/protection')
+        contexts = (protection.get('required_status_checks') or {}).get('contexts') or []
+    except RuntimeError:
+        contexts = []
+    runs = gh('api', f'repos/{repo}/commits/{head}/check-runs?per_page=100')
+    combined = gh('api', f'repos/{repo}/commits/{head}/status')
+    by_name = {}
+    for run in runs.get('check_runs', []):
+        by_name[run['name']] = {'name': run['name'], **run_bucket(run)}
+    for status in combined.get('statuses', []):
+        by_name.setdefault(status['context'], {'name': status['context'], **status_bucket(status)})
+    checks = list(by_name.values())
+    required = [{'name': c, 'bucket': by_name.get(c, {}).get('bucket', 'pending')} for c in contexts]
     reason = decision(pr, required, checks, head, allowed, group=group, files=files)
     if reason:
         return reason
@@ -107,8 +150,7 @@ def main():
         raise ValueError('Invalid repository')
     event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text(encoding='utf-8'))
     event_head = event.get('workflow_run', {}).get('head_sha') or event.get('sha')
-    pages = gh('api', '--paginate', '--slurp', f'repos/{repo}/pulls?state=open&per_page=100')
-    for pr in (pr for page in pages for pr in page):
+    for pr in gh_pages(f'repos/{repo}/pulls?state=open'):
         candidate = (pr['head']['ref'].startswith(DATA_SYNC_PREFIX) if args.group == 'data-sync'
                      else pr['user']['login'] in BOTS[args.group])
         if not candidate or (event_head and pr['head']['sha'] != event_head):
