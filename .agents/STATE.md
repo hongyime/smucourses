@@ -1,3 +1,11 @@
+## Course updates visualisation + data-sync auto-merge - 2026-12-11
+
+- Spec/plan: `.omo/plans/course-updates-automerge.md` (local-only; `.omo` is gitignored).
+- Added `scripts/course_updates.py` snapshot diff + `scripts/backfill_updates.py`; backfilled `web/src/data/updates.json` (72 syncs, 2026-09-27 to 2026-12-11) and `updates_latest.json` from `data-sync/*` branch snapshots, spot-checked against branch snapshots. `transform_data.py` now appends future syncs. 28 pipeline tests pass.
+- Web: `/updates` timeline + weekly chart + filters, per-course Change History, homepage latest-sync strip, Navbar link. `npm test`, lint, and build pass (3,732 pages).
+- Auto-merge: new `data-sync` group in `.github/scripts/checked-bot-merge.py` (branch prefix + data-only paths + required Build/Vercel + exact head SHA re-check) and `.github/workflows/auto-merge-data-sync.yml`. Activation still requires main branch protection requiring Build + Vercel, then the backlog sweep (merge newest data-sync PR via checked script, close superseded PRs, delete branches) — both follow this PR's merge.
+- Docs: `docs/scraper-pattern.md` replication guide + fill-in agent prompt (force-added; `docs/` is gitignored by the fleet template).
+
 ## Portability maintenance - 2026-09-27
 
 - Added Linux wrappers for shared PowerShell data commands and a native TypeScript check command; documented PowerShell 7 and optional Windows scheduling. Stub dispatch contracts passed; no provider, pipeline, commit or push operation ran.

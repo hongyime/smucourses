@@ -7,6 +7,8 @@ import CourseSchedules from "@/components/CourseSchedules";
 import BackButton from "@/components/BackButton";
 import BidAnalytics, { CourseBidData } from "@/components/BidAnalytics";
 import allBidData from "@/data/bids.json";
+import rawUpdates from "@/data/updates.json";
+import { FIELD_LABELS, UpdatesHistory, formatValue, historyFor } from "@/lib/updates";
 // Help next.js pre-render (SSG) these paths
 export async function generateStaticParams() {
   const courses = rawCourses as CourseData[];
@@ -22,6 +24,9 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ i
   const courseBidData = course
     ? ((allBidData as Record<string, CourseBidData>)[course.code] ?? null)
     : null;
+  const courseHistory = course
+    ? historyFor((rawUpdates as UpdatesHistory).syncs ?? [], course.code)
+    : [];
 
   if (!course) {
     return (
@@ -132,6 +137,45 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ i
               <BidAnalytics data={courseBidData} />
             </div>
           </div>
+
+          {courseHistory.length > 0 && (
+            <div className="mt-10">
+              <h2 className="text-xl font-bold mb-4 text-black dark:text-white">Change History</h2>
+              <ul className="space-y-3">
+                {courseHistory.map((entry) => (
+                  <li key={entry.date} className="bg-black/5 dark:bg-white/5 rounded-lg px-4 py-3 text-sm">
+                    <span className="font-semibold text-neutral-800 dark:text-neutral-200">{entry.date}</span>
+                    <span
+                      className={`ml-3 px-2 py-0.5 rounded text-xs font-semibold ${
+                        entry.type === "added"
+                          ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                          : entry.type === "removed"
+                            ? "bg-rose-500/15 text-rose-600 dark:text-rose-400"
+                            : "bg-amber-500/15 text-amber-600 dark:text-amber-400"
+                      }`}
+                    >
+                      {entry.type}
+                    </span>
+                    {entry.fields && (
+                      <ul className="mt-2 space-y-1 text-neutral-600 dark:text-neutral-400">
+                        {Object.entries(entry.fields).map(([field, change]) => (
+                          <li key={field}>
+                            <span className="font-medium text-neutral-700 dark:text-neutral-300">
+                              {FIELD_LABELS[field] ?? field}:
+                            </span>{" "}
+                            {formatValue(change.from)} → {formatValue(change.to)}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                ))}
+              </ul>
+              <Link href="/updates" className="inline-block mt-3 text-sm text-indigo-500 hover:underline">
+                View all catalog updates →
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </div>

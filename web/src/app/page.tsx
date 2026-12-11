@@ -3,7 +3,10 @@
 import { useState, useEffect } from "react";
 import { Search, BookOpen, GraduationCap, Clock, Award } from "lucide-react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { motion, Variants } from "framer-motion";
+import rawLatest from "@/data/updates_latest.json";
+import { SyncEntry } from "@/lib/updates";
 
 const phrases = [
   "Discover your courses.",
@@ -14,6 +17,7 @@ const phrases = [
 ];
 
 export default function Home() {
+  const latestSync = rawLatest as unknown as SyncEntry;
   const [searchQuery, setSearchQuery] = useState("");
   const router = useRouter();
 
@@ -112,6 +116,47 @@ export default function Home() {
               </motion.div>
             ))}
           </motion.div>
+
+          {latestSync && latestSync.changes.length > 0 && (
+            <motion.div variants={itemVariants} className="glass-panel p-6 mt-6 text-left">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+                <h3 className="text-lg font-semibold text-neutral-900 dark:text-white">
+                  Latest catalog sync · {latestSync.date}
+                </h3>
+                <span className="text-sm text-neutral-500 dark:text-neutral-400">
+                  {latestSync.totals.added} added · {latestSync.totals.removed} removed · {latestSync.totals.changed} changed
+                </span>
+              </div>
+              <ul className="space-y-1.5 text-sm">
+                {latestSync.changes.slice(0, 6).map((change) => (
+                  <li key={change.code} className="flex items-baseline gap-2">
+                    {change.type === "removed" ? (
+                      <span className="font-mono font-semibold text-neutral-700 dark:text-neutral-300">{change.code}</span>
+                    ) : (
+                      <Link href={`/courses/${change.code}`} className="font-mono font-semibold text-indigo-500 hover:underline">
+                        {change.code}
+                      </Link>
+                    )}
+                    <span className="text-neutral-600 dark:text-neutral-400 truncate">{change.name}</span>
+                    <span
+                      className={`ml-auto shrink-0 px-2 py-0.5 rounded text-xs font-semibold ${
+                        change.type === "added"
+                          ? "bg-emerald-500/15 text-emerald-600 dark:text-emerald-400"
+                          : change.type === "removed"
+                            ? "bg-rose-500/15 text-rose-600 dark:text-rose-400"
+                            : "bg-amber-500/15 text-amber-600 dark:text-amber-400"
+                      }`}
+                    >
+                      {change.type}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/updates" className="inline-block mt-3 text-sm text-indigo-500 hover:underline">
+                View full update history →
+              </Link>
+            </motion.div>
+          )}
         </motion.div>
       </div>
     </div>
