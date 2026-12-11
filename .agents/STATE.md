@@ -1,3 +1,10 @@
+## Activation complete - 2026-12-11
+
+- Bootstrap PR #136 merged (`cbc3c76`); fix PR #137 (`a5dc9d1`) replaced `--slurp`/`gh pr checks --json` with manual pagination + REST check fetching (gh 2.46 incompatibilities found by local dry-run).
+- Main protection live: required contexts `Build` + `Vercel`, admins enforced, strict (up-to-date) off.
+- Sweep run 48805390572 auto-merged PR #135 (“merged checked head”); backlog sweep closed 70 superseded data-sync PRs and deleted 71 `data-sync/*` branches (history was already backfilled). 18 non-data-sync PRs remain untouched (dependabot + config-sync).
+- Next daily cron (2026-12-12 00:00 UTC) is the first fully automatic cycle: sync → PR → checks → checked merge.
+
 ## Course updates visualisation + data-sync auto-merge - 2026-12-11
 
 - Spec/plan: `.omo/plans/course-updates-automerge.md` (local-only; `.omo` is gitignored).
