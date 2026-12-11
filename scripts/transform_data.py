@@ -1,6 +1,7 @@
 import re
 from pathlib import Path
 from datetime import datetime
+from course_updates import append_sync, compute_diff, latest_entry
 from json_io import load_json, write_json_atomic
 
 def normalize_code(code):
@@ -522,8 +523,22 @@ def main():
         "schools": len(schools_list)
     }
 
+    # Course-change history: diff against the previous snapshot (still on
+    # disk here) before it is overwritten below.
+    prev_courses_file = proc_dir / "courses.json"
+    prev_courses = load_json(prev_courses_file, list) if prev_courses_file.exists() else []
+    updates_file = proc_dir / "updates.json"
+    updates_history = (
+        load_json(updates_file, dict) if updates_file.exists()
+        else {"generatedAt": stats["lastUpdated"], "syncs": []}
+    )
+    sync_entry = compute_diff(prev_courses, final_courses, stats["lastUpdated"]) if prev_courses else None
+    append_sync(updates_history, sync_entry)
+
     print("Saving processed data...")
     write_json_atomic(proc_dir / "courses.json", final_courses, ensure_ascii=False)
+    write_json_atomic(updates_file, updates_history, ensure_ascii=False)
+    write_json_atomic(proc_dir / "updates_latest.json", latest_entry(updates_history), ensure_ascii=False)
     write_json_atomic(proc_dir / "professors.json", professors_list, ensure_ascii=False)
     write_json_atomic(proc_dir / "search_index.json", search_index, ensure_ascii=False)
     write_json_atomic(proc_dir / "professor_search_index.json", professor_search_index, ensure_ascii=False)

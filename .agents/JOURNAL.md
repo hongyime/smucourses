@@ -4,3 +4,4 @@
 
 - 2026-09-27: Added Linux wrappers for shared PowerShell data commands and a native TypeScript check command; documented PowerShell 7 and optional Windows scheduling. Stub dispatch contracts passed; no provider, pipeline, commit or push operation ran.
 - 2026-09-27: Prepared reviewed portability/privacy changes on the current default branch with maintenance-only file selection and preserved original workspace state.
+- 2026-12-11: Shipped course-change history (backfilled 72 daily syncs from data-sync/* snapshots into `web/src/data/updates.json`), `/updates` visualisation with per-course history, checked `data-sync` auto-merge group + workflow, and `docs/scraper-pattern.md`. Backlog sweep and main protection activation follow the bootstrap PR merge.

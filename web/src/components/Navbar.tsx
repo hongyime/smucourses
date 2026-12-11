@@ -39,6 +39,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Browse", href: "/browse" },
+    { name: "Updates", href: "/updates" },
     { name: "Compare", href: "/compare" },
     { name: "Bookmarks", href: "/bookmarks" },
   ];

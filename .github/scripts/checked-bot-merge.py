@@ -15,28 +15,45 @@ import subprocess
 BOTS = {
     'dependabot': {'dependabot[bot]'},
     'other': {'snyk-bot', 'sourcery-ai[bot]', 'deepsource-autofix[bot]', 'copilot-swe-agent[bot]'},
+    'data-sync': set(),
 }
 
+DATA_SYNC_PREFIX = 'data-sync/'
+DATA_PATH_PREFIXES = ('web/src/data/', 'data/')
+REQUIRED_BY_GROUP = {'data-sync': ('Build', 'Vercel')}
 
-def decision(pr, required, checks, expected_head, allowed):
-    if pr.get('state') != 'open' or pr.get('draft') or pr.get('user', {}).get('login') not in allowed:
+
+def decision(pr, required, checks, expected_head, allowed, group='other', files=None):
+    if pr.get('state') != 'open' or pr.get('draft'):
+        return 'not an eligible open bot PR'
+    if group != 'data-sync' and pr.get('user', {}).get('login') not in allowed:
         return 'not an eligible open bot PR'
     if pr.get('head', {}).get('repo', {}).get('full_name') != pr.get('base', {}).get('repo', {}).get('full_name'):
         return 'fork PR requires manual review'
     if pr.get('base', {}).get('ref') != pr.get('base', {}).get('repo', {}).get('default_branch'):
         return 'not targeting the default branch'
+    if group == 'data-sync':
+        if not pr.get('head', {}).get('ref', '').startswith(DATA_SYNC_PREFIX):
+            return 'not a data-sync branch'
+        if files is None or any(not f.startswith(DATA_PATH_PREFIXES) for f in files):
+            return 'data-sync PR touches non-data paths'
     if pr.get('head', {}).get('sha') != expected_head:
         return 'PR head changed'
     if pr.get('mergeable') is not True or pr.get('mergeable_state') != 'clean':
         return 'mergeability or repository rules are not satisfied'
-    if not required or not any(c.get('name') == 'Build' and c.get('workflow') == 'Build Check' for c in required):
+    wanted = REQUIRED_BY_GROUP.get(group, ('Build',))
+    required_names = [c.get('name') for c in required]
+    if not required or any(w not in required_names for w in wanted):
         return 'a required Build Check / Build result is missing'
     if any(c.get('bucket') != 'pass' for c in required):
         return 'required checks have not all passed'
     if not checks or any(c.get('bucket') not in {'pass', 'skipping'} for c in checks):
         return 'other checks are unfinished or unsuccessful'
-    if not any(c.get('name') == 'Build' and c.get('workflow') == 'Build Check' and c.get('state') == 'SUCCESS' for c in checks):
-        return 'the current head has no successful Build Check / Build'
+    def successful(name):
+        return any(c.get('name') == name and c.get('state') == 'SUCCESS'
+                   and (name != 'Build' or c.get('workflow') == 'Build Check') for c in checks)
+    if any(not successful(w) for w in wanted):
+        return 'a required check has no successful result on the current head'
     return None
 
 
@@ -50,22 +67,26 @@ def gh(*args, checks=False):
     return json.loads(result.stdout)
 
 
-def inspect_and_merge(repo, number, allowed, event_head=None, dry_run=False):
+def inspect_and_merge(repo, number, allowed, event_head=None, dry_run=False, group='other'):
     endpoint = f'repos/{repo}/pulls/{number}'
     pr = gh('api', endpoint)
     head = pr['head']['sha']
-    preliminary = decision(pr, [], [], event_head or head, allowed)
+    files = None
+    if group == 'data-sync':
+        pages = gh('api', '--paginate', '--slurp', f'{endpoint}/files')
+        files = [f['filename'] for page in pages for f in page]
+    preliminary = decision(pr, [], [], event_head or head, allowed, group=group, files=files)
     if preliminary != 'a required Build Check / Build result is missing':
         return preliminary
     fields = 'name,bucket,state,workflow'
     required = gh('pr', 'checks', str(number), '--repo', repo, '--required', '--json', fields, checks=True)
     checks = gh('pr', 'checks', str(number), '--repo', repo, '--json', fields, checks=True)
-    reason = decision(pr, required, checks, head, allowed)
+    reason = decision(pr, required, checks, head, allowed, group=group, files=files)
     if reason:
         return reason
     # Fetch metadata again after the potentially multi-request check lookup.
     latest = gh('api', endpoint)
-    reason = decision(latest, required, checks, head, allowed)
+    reason = decision(latest, required, checks, head, allowed, group=group, files=files)
     if reason:
         return reason
     if dry_run:
@@ -88,10 +109,12 @@ def main():
     event_head = event.get('workflow_run', {}).get('head_sha') or event.get('sha')
     pages = gh('api', '--paginate', '--slurp', f'repos/{repo}/pulls?state=open&per_page=100')
     for pr in (pr for page in pages for pr in page):
-        if pr['user']['login'] not in BOTS[args.group] or (event_head and pr['head']['sha'] != event_head):
+        candidate = (pr['head']['ref'].startswith(DATA_SYNC_PREFIX) if args.group == 'data-sync'
+                     else pr['user']['login'] in BOTS[args.group])
+        if not candidate or (event_head and pr['head']['sha'] != event_head):
             continue
         try:
-            outcome = inspect_and_merge(repo, pr['number'], BOTS[args.group], event_head, args.dry_run)
+            outcome = inspect_and_merge(repo, pr['number'], BOTS[args.group], event_head, args.dry_run, group=args.group)
         except (RuntimeError, ValueError, KeyError, TypeError, subprocess.TimeoutExpired):
             outcome = 'check lookup failed or returned incomplete data; PR left open'
         print(f"PR #{pr['number']}: {outcome}")
