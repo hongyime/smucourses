@@ -67,8 +67,8 @@ Deliverables: fetch script(s), transform script, daily Actions workflow, checked
 2. Require the build + deploy contexts on `main`, e.g.:
 
 ```bash
-gh api --method PUT repos/<owner>/<repo>/branches/main/protection -f \
-  'required_status_checks[strict]=false' \
+gh api --method PUT repos/<owner>/<repo>/branches/main/protection \
+  -F 'required_status_checks[strict]=false' \
   -f 'required_status_checks[contexts][]=Build' \
   -f 'required_status_checks[contexts][]=Vercel' \
   -F 'enforce_admins=true' -F 'required_pull_request_reviews=null' -F 'restrictions=null'
