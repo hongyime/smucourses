@@ -101098,5 +101098,115 @@
     "professor": "LIU PENG",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE229",
+    "section": "G1",
+    "classNbr": "1002",
+    "time": "WED 3:30PM - 6:45PM",
+    "location": "LKCSB Seminar Room 3-9",
+    "professor": "SHANG BOTONG",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "MGMT223",
+    "section": "G10",
+    "classNbr": "1012",
+    "time": "THU 1:00PM - 4:15PM",
+    "location": "SOSS/CIS Seminar Room 2-1",
+    "professor": "WHITNEY, ZHANG WEI",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "MGMT236",
+    "section": "G20",
+    "classNbr": "1013",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOSS/CIS Seminar Room 2-1",
+    "professor": "WHITNEY, ZHANG WEI",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "MGMT247",
+    "section": "G10",
+    "classNbr": "1014",
+    "time": "THU 1:00PM - 4:15PM",
+    "location": "SOSS/CIS Seminar Room 1-3",
+    "professor": "KEVIN CHEONG",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "MGMT312",
+    "section": "G10",
+    "classNbr": "1016",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOSS/CIS Seminar Room 1-1",
+    "professor": "JUDY TAN",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "MGMT312",
+    "section": "G20",
+    "classNbr": "1017",
+    "time": "THU 1:00PM - 4:15PM",
+    "location": "SOSS/CIS Seminar Room 1-1",
+    "professor": "JUDY TAN",
+    "term": "2025-26 Term 3B starting 22-Jun-26",
+    "termCode": "2532"
+  },
+  {
+    "courseCode": "IDST304",
+    "section": "G1",
+    "classNbr": "2789",
+    "time": "",
+    "location": "",
+    "professor": "GEORGE WONG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IDST304",
+    "section": "G2",
+    "classNbr": "2790",
+    "time": "",
+    "location": "",
+    "professor": "KENNETH TAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IDST304",
+    "section": "G3",
+    "classNbr": "2791",
+    "time": "",
+    "location": "",
+    "professor": "TSAI MING-HONG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IDST304",
+    "section": "G4",
+    "classNbr": "2792",
+    "time": "",
+    "location": "",
+    "professor": "ANDREE HARTANTO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IDST304",
+    "section": "G5",
+    "classNbr": "2793",
+    "time": "",
+    "location": "",
+    "professor": "ANDREE HARTANTO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
   }
 ]
