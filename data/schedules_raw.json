@@ -94425,7 +94425,7 @@
     "classNbr": "1735",
     "time": "",
     "location": "",
-    "professor": "NYAN TUN ZAW",
+    "professor": "ANG KIAN WEE",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -104206,6 +104206,236 @@
     "time": "TUE 8:15AM - 11:30AM",
     "location": "SOSS/CIS Seminar Room 1-1",
     "professor": "PAULIN TAY STRAUGHAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G1",
+    "classNbr": "1274",
+    "time": "MON 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-5",
+    "professor": "ROSIE CHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G10",
+    "classNbr": "1283",
+    "time": "WED 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-10",
+    "professor": "WU ZHENGXIAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G11",
+    "classNbr": "1284",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-10",
+    "professor": "WU ZHENGXIAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G12",
+    "classNbr": "1285",
+    "time": "FRI 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-5",
+    "professor": "WU ZHENGXIAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G13",
+    "classNbr": "1286",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room B1-1",
+    "professor": "DANIEL SOH",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G14",
+    "classNbr": "1287",
+    "time": "MON 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-10",
+    "professor": "GAN CHUI GOH",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G15",
+    "classNbr": "1288",
+    "time": "MON 12:00PM - 3:15PM",
+    "location": "YPHSL Seminar Room 3-12",
+    "professor": "RAYMOND TEO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G2",
+    "classNbr": "1275",
+    "time": "MON 12:00PM - 3:15PM",
+    "location": "SOE/SCIS2 Seminar Room 2-5",
+    "professor": "ROSIE CHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G3",
+    "classNbr": "1276",
+    "time": "TUE 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-5",
+    "professor": "ROSIE CHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G4",
+    "classNbr": "1277",
+    "time": "FRI 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 2-10",
+    "professor": "GOH JING RONG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G5",
+    "classNbr": "1278",
+    "time": "TUE 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room B1-1",
+    "professor": "KWONG KOON SHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G6",
+    "classNbr": "1279",
+    "time": "TUE 3:30PM - 6:45PM",
+    "location": "SOE/SCIS2 Seminar Room B1-1",
+    "professor": "KWONG KOON SHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G7",
+    "classNbr": "1280",
+    "time": "WED 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room B1-1",
+    "professor": "KWONG KOON SHING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G8",
+    "classNbr": "1281",
+    "time": "WED 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room B1-2",
+    "professor": "LIU SHEW FAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "G9",
+    "classNbr": "1282",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room B1-2",
+    "professor": "LIU SHEW FAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1203",
+    "section": "G1",
+    "classNbr": "1290",
+    "time": "MON 12:00PM - 3:15PM",
+    "location": "SOE/SCIS2 Seminar Room 2-10",
+    "professor": "YANG ZHENLIN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1203",
+    "section": "G2",
+    "classNbr": "1291",
+    "time": "TUE 12:00PM - 3:15PM",
+    "location": "SOE/SCIS2 Seminar Room 2-5",
+    "professor": "YANG ZHENLIN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1203",
+    "section": "G3",
+    "classNbr": "1292",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "SOE/SCIS2 Seminar Room 3-3",
+    "professor": "HO SHENG CHAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF101",
+    "section": "G1",
+    "classNbr": "1234",
+    "time": "THU 8:15AM - 11:30AM",
+    "location": "LKCSB Seminar Room 3-8",
+    "professor": "ZHAO YIBAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF102",
+    "section": "G1",
+    "classNbr": "1332",
+    "time": "TUE 3:30PM - 6:45PM",
+    "location": "SOA Seminar Room 1-3",
+    "professor": "TEE CHYNG WEN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF205",
+    "section": "G1",
+    "classNbr": "1334",
+    "time": "THU 3:30PM - 6:45PM",
+    "location": "SOA Seminar Room 1-3",
+    "professor": "ZHAO YIBAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF206",
+    "section": "G1",
+    "classNbr": "1560",
+    "time": "MON 12:00PM - 3:15PM",
+    "location": "LKCSB Seminar Room 3-6",
+    "professor": "LIU PENG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF307",
+    "section": "G1",
+    "classNbr": "1333",
+    "time": "THU 12:00PM - 3:15PM",
+    "location": "SOA Seminar Room 3-4",
+    "professor": "TEE CHYNG WEN",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   }
