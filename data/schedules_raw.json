@@ -105368,5 +105368,25 @@
     "professor": "CHUA HONG NGOH",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
+  },
+  {
+    "courseCode": "IDIS010",
+    "section": "SG81",
+    "classNbr": "2826",
+    "time": "",
+    "location": "",
+    "professor": "GEORGE WONG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "QF101",
+    "section": "SG81",
+    "classNbr": "2854",
+    "time": "",
+    "location": "",
+    "professor": "ZHAO YIBAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
   }
 ]
