@@ -105388,5 +105388,55 @@
     "professor": "ZHAO YIBAO",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "SG81",
+    "classNbr": "2817",
+    "time": "",
+    "location": "",
+    "professor": "GAN CHUI GOH",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "SG82",
+    "classNbr": "2818",
+    "time": "",
+    "location": "",
+    "professor": "LIU SHEW FAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "SG83",
+    "classNbr": "2819",
+    "time": "",
+    "location": "",
+    "professor": "RAYMOND TEO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "COR-STAT1202",
+    "section": "SG84",
+    "classNbr": "2820",
+    "time": "",
+    "location": "",
+    "professor": "WU ZHENGXIAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "PSYC112",
+    "section": "SG81",
+    "classNbr": "2827",
+    "time": "",
+    "location": "",
+    "professor": "JACINTH TAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
   }
 ]
