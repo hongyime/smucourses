@@ -105448,5 +105448,15 @@
     "professor": "ARNE JONNI SUPPE",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
+  },
+  {
+    "courseCode": "SE401",
+    "section": "G3",
+    "classNbr": "2850",
+    "time": "",
+    "location": "",
+    "professor": "WINNIE LOH",
+    "term": "2026-27 Term 1 starting 17-Aug-26",
+    "termCode": "2610"
   }
 ]
