@@ -105458,5 +105458,55 @@
     "professor": "WINNIE LOH",
     "term": "2026-27 Term 1 starting 17-Aug-26",
     "termCode": "2610"
+  },
+  {
+    "courseCode": "IDST302",
+    "section": "G1",
+    "classNbr": "2895",
+    "time": "",
+    "location": "",
+    "professor": "MASSIMILIANO LANDI",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OPIM101",
+    "section": "SG81",
+    "classNbr": "2891",
+    "time": "",
+    "location": "",
+    "professor": "LIEW SING LOON",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OPIM201",
+    "section": "SG81",
+    "classNbr": "2892",
+    "time": "",
+    "location": "",
+    "professor": "OMER SARITAC",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OPIM201",
+    "section": "SG82",
+    "classNbr": "2893",
+    "time": "",
+    "location": "",
+    "professor": "WEE KWAN ENG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OPIM201",
+    "section": "SG83",
+    "classNbr": "2894",
+    "time": "",
+    "location": "",
+    "professor": "YANGFANG (HELEN) ZHOU",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
   }
 ]
