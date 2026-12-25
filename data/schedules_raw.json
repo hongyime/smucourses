@@ -105508,5 +105508,35 @@
     "professor": "YANGFANG (HELEN) ZHOU",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
+  },
+  {
+    "courseCode": "OBHR101",
+    "section": "SG81",
+    "classNbr": "2888",
+    "time": "",
+    "location": "",
+    "professor": "KENNETH TAI",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OBHR101",
+    "section": "SG82",
+    "classNbr": "2890",
+    "time": "",
+    "location": "",
+    "professor": "MCGUIRE, JACK",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "OBHR101",
+    "section": "SG83",
+    "classNbr": "2889",
+    "time": "",
+    "location": "",
+    "professor": "SIM SU-HSIEN, SAMANTHA",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
   }
 ]
