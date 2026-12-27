@@ -93575,7 +93575,7 @@
     "classNbr": "2360",
     "time": "THU 8:15AM - 11:30AM",
     "location": "SOE/SCIS2 Seminar Room 3-7",
-    "professor": "SIS INSTRUCTOR 1",
+    "professor": "DOUGLAS TOH",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -93655,7 +93655,7 @@
     "classNbr": "1265",
     "time": "FRI 12:00PM - 3:15PM",
     "location": "SCIS1 Seminar Room 2-2",
-    "professor": "SIS INSTRUCTOR 7",
+    "professor": "IVAN TAN WEI HAN",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -93745,7 +93745,7 @@
     "classNbr": "1599",
     "time": "WED 3:30PM - 6:45PM",
     "location": "SOE/SCIS2 Seminar Room 3-10",
-    "professor": "SIS INSTRUCTOR 2",
+    "professor": "TENG TECK HOU",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -93755,7 +93755,7 @@
     "classNbr": "1965",
     "time": "MON 7:00PM - 10:15PM",
     "location": "SCIS1 Seminar Room 3-4",
-    "professor": "SIS INSTRUCTOR 3",
+    "professor": "EDWIN CHONG",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94065,7 +94065,7 @@
     "classNbr": "1522",
     "time": "MON 8:15AM - 11:30AM",
     "location": "SOE/SCIS2 Seminar Room 3-1",
-    "professor": "SIS INSTRUCTOR 4",
+    "professor": "TONY HALIM",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94195,7 +94195,7 @@
     "classNbr": "1384",
     "time": "TUE 7:00PM - 10:15PM",
     "location": "SCIS1 Seminar Room 3-2",
-    "professor": "SIS INSTRUCTOR 10",
+    "professor": "ANDREW WONG",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94245,7 +94245,7 @@
     "classNbr": "1523",
     "time": "FRI 8:15AM - 11:30AM",
     "location": "SOE/SCIS2 Seminar Room 3-8",
-    "professor": "SIS INSTRUCTOR 8",
+    "professor": "CHOW KONG MING",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94255,7 +94255,7 @@
     "classNbr": "2554",
     "time": "TUE 3:30PM - 6:45PM",
     "location": "SCIS1 Seminar Room 2-4",
-    "professor": "SIS INSTRUCTOR 7",
+    "professor": "JOANNA TEO",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94295,7 +94295,7 @@
     "classNbr": "2374",
     "time": "TUE 7:00PM - 10:15PM",
     "location": "SCIS1 Seminar Room 2-3",
-    "professor": "SIS INSTRUCTOR 9",
+    "professor": "MARUTHI PRITHIVIRAJAN",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94305,7 +94305,7 @@
     "classNbr": "2368",
     "time": "WED 7:00PM - 10:15PM",
     "location": "SCIS1 Seminar Room 3-4",
-    "professor": "SIS INSTRUCTOR 11",
+    "professor": "ADRIANA BANOZIC",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -94425,7 +94425,7 @@
     "classNbr": "1735",
     "time": "",
     "location": "",
-    "professor": "ANG KIAN WEE",
+    "professor": "NYAN TUN ZAW",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -105536,6 +105536,206 @@
     "time": "",
     "location": "",
     "professor": "SIM SU-HSIEN, SAMANTHA",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS105",
+    "section": "SG81",
+    "classNbr": "2835",
+    "time": "",
+    "location": "",
+    "professor": "OKKAR KYAW",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS112",
+    "section": "SG81",
+    "classNbr": "2836",
+    "time": "",
+    "location": "",
+    "professor": "KOH KWAN CHIN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS112",
+    "section": "SG82",
+    "classNbr": "2837",
+    "time": "",
+    "location": "",
+    "professor": "SERENA GOH",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS112",
+    "section": "SG83",
+    "classNbr": "2838",
+    "time": "",
+    "location": "",
+    "professor": "SWETHA GOTTIPATI",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS112",
+    "section": "SG84",
+    "classNbr": "2839",
+    "time": "",
+    "location": "",
+    "professor": "ZHENG BAIHUA",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS113",
+    "section": "SG81",
+    "classNbr": "2840",
+    "time": "",
+    "location": "",
+    "professor": "KOH KWAN CHIN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS113",
+    "section": "SG82",
+    "classNbr": "2841",
+    "time": "",
+    "location": "",
+    "professor": "LI JIANNAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS113",
+    "section": "SG83",
+    "classNbr": "2842",
+    "time": "",
+    "location": "",
+    "professor": "MANOJ THULASIDAS",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS213",
+    "section": "SG81",
+    "classNbr": "2843",
+    "time": "",
+    "location": "",
+    "professor": "XIE XIAOFEI",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS214",
+    "section": "SG81",
+    "classNbr": "2844",
+    "time": "",
+    "location": "",
+    "professor": "KIRUTHIKA RAMANATHAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS214",
+    "section": "SG82",
+    "classNbr": "2845",
+    "time": "",
+    "location": "",
+    "professor": "PAUL ROBERT GRIFFIN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS442",
+    "section": "SG81",
+    "classNbr": "2846",
+    "time": "",
+    "location": "",
+    "professor": "ZHANG ZHIYUAN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS485",
+    "section": "G1",
+    "classNbr": "2896",
+    "time": "",
+    "location": "",
+    "professor": "WANG HAI",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS485",
+    "section": "G2",
+    "classNbr": "2897",
+    "time": "",
+    "location": "",
+    "professor": "LIM HOW KHANG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS485",
+    "section": "G3",
+    "classNbr": "2898",
+    "time": "",
+    "location": "",
+    "professor": "CHRIS POSKITT",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "IS485",
+    "section": "G4",
+    "classNbr": "2899",
+    "time": "",
+    "location": "",
+    "professor": "JASON GRANT ALLEN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "LAW103_603",
+    "section": "SG81",
+    "classNbr": "2855",
+    "time": "",
+    "location": "",
+    "professor": "LIM HOW KHANG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "LAW105_605",
+    "section": "SG81",
+    "classNbr": "2856",
+    "time": "",
+    "location": "",
+    "professor": "JERROLD SOH",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "LAW105_605",
+    "section": "SG82",
+    "classNbr": "2857",
+    "time": "",
+    "location": "",
+    "professor": "LIU SHENG, NICHOLAS",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "LAW204_624",
+    "section": "SG81",
+    "classNbr": "2868",
+    "time": "",
+    "location": "",
+    "professor": "ONG, BENJAMIN JOSHUA",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   }
