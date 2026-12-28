@@ -94425,7 +94425,7 @@
     "classNbr": "1735",
     "time": "",
     "location": "",
-    "professor": "NYAN TUN ZAW",
+    "professor": "ANG KIAN WEE",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -98515,7 +98515,7 @@
     "classNbr": "2227",
     "time": "MON 8:15AM - 11:30AM",
     "location": "LKCSB Seminar Room 3-4",
-    "professor": "JACK HONG JIAJUN",
+    "professor": "BAO, YANLIN",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   },
@@ -105736,6 +105736,116 @@
     "time": "",
     "location": "",
     "professor": "ONG, BENJAMIN JOSHUA",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE101",
+    "section": "SG81",
+    "classNbr": "2870",
+    "time": "",
+    "location": "",
+    "professor": "DAVID DING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE101",
+    "section": "SG82",
+    "classNbr": "2871",
+    "time": "",
+    "location": "",
+    "professor": "KE JINGHAO",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE101",
+    "section": "SG83",
+    "classNbr": "2872",
+    "time": "",
+    "location": "",
+    "professor": "LEE KA SING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE102",
+    "section": "SG81",
+    "classNbr": "2873",
+    "time": "",
+    "location": "",
+    "professor": "CHAN SOON HUAT",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE102",
+    "section": "SG82",
+    "classNbr": "2874",
+    "time": "",
+    "location": "",
+    "professor": "GAN YOKE WAH, KAREN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE102",
+    "section": "SG83",
+    "classNbr": "2875",
+    "time": "",
+    "location": "",
+    "professor": "JACK HONG JIAJUN",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE104",
+    "section": "SG81",
+    "classNbr": "2876",
+    "time": "",
+    "location": "",
+    "professor": "DAVID DING",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE201",
+    "section": "SG81",
+    "classNbr": "2877",
+    "time": "",
+    "location": "",
+    "professor": "JOHN SEQUEIRA",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "FNCE231",
+    "section": "SG81",
+    "classNbr": "2885",
+    "time": "",
+    "location": "",
+    "professor": "VICTOR ONG",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "MGMT102",
+    "section": "SG81",
+    "classNbr": "2886",
+    "time": "",
+    "location": "",
+    "professor": "SIMON SCHILLEBEECKX",
+    "term": "2026-27 Term 2 starting 11-Jan-27",
+    "termCode": "2620"
+  },
+  {
+    "courseCode": "MGMT106",
+    "section": "SG81",
+    "classNbr": "2887",
+    "time": "",
+    "location": "",
+    "professor": "THIA SIM PENG",
     "term": "2026-27 Term 2 starting 11-Jan-27",
     "termCode": "2620"
   }
