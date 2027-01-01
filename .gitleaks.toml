@@ -1,0 +1,8 @@
+title = "smucourses allowlist"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated course/bidding data JSON (non-code, refreshed by pipeline)"
+paths = ['''data/''', '''web/src/data/''']
