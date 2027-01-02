@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
 
@@ -32,7 +33,7 @@ export default function RootLayout({
             {children}
           </main>
         </ThemeProvider>
-      </body>
+      <SpeedInsights /></body>
     </html>
   );
 }
